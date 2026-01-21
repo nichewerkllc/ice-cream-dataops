@@ -18,7 +18,7 @@ workflowDefinition:
     type: transformation
     parameters:
       transformation:
-        externalId: 'create_asset_hierarchy'
+        externalId: 'contextualize_ts_assets'
         concurrencyPolicy: fail
     name: 'Task two'
     description: Second task
@@ -45,7 +45,6 @@ workflowDefinition:
     parameters:
       function:
         externalId: oee_timeseries
-        data: { "hours": 1 }
     name: 'Task Four'
     description: Fourth task
     retries: 3
